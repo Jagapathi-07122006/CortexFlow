@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: cortexflow
+version: "1.0.0"
+description: "A deterministic workflow analysis agent that converts user-provided task lists into traceable dependency plans."
+tools:
+  - parse-work-items
+  - build-dependency-plan
+  - validate-workflow
+skills:
+  - dependency-aware-workflow

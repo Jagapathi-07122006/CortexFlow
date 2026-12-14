@@ -1,0 +1,11 @@
+name: validate-workflow
+description: Check dependency references and detect dependency cycles.
+inputs:
+  items:
+    type: array
+    required: true
+outputs:
+  valid:
+    type: boolean
+  errors:
+    type: array

@@ -1,0 +1,9 @@
+name: parse-work-items
+description: Validate the structure of user-supplied work-item records.
+inputs:
+  items:
+    type: array
+    required: true
+outputs:
+  errors:
+    type: array

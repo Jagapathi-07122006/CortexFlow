@@ -1,0 +1,10 @@
+{
+  "items": [
+    {"id": "requirements", "title": "Collect requirements", "depends_on": []},
+    {"id": "architecture", "title": "Draft architecture", "depends_on": ["requirements"]},
+    {"id": "backend", "title": "Implement backend", "depends_on": ["architecture"]},
+    {"id": "frontend", "title": "Implement frontend", "depends_on": ["architecture"]},
+    {"id": "integration", "title": "Integrate components", "depends_on": ["backend", "frontend"]}
+  ],
+  "completed_ids": ["requirements"]
+}
